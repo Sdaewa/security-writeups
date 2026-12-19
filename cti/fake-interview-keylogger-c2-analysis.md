@@ -46,7 +46,7 @@ Not done, on purpose: deobfuscation, execution, testing whether the Firebase dat
 - **`5/` holds 37 files.** The main payloads (`1`, `2`, `4`–`12`, about 130–170 KB each) use string-array obfuscation (`_0x…` style). The `_3` files are different builds for the `S3` tier. Files `1` and `5_3` are byte-identical, so the numbering is reused.
 - **`_a` files** (about 70 KB) are a second obfuscation family that loads `path`, `os`, `fs` and `child_process`. The server once appended them to the main payload; that code is commented out in the last version.
 - **`0` and `10_a` are empty.** This is the `S1` response: "send nothing".
-- **Plaintext strings** in the main payloads: `chrome`, `exodus`, `keychain`, `wallet`, `child_process`; file `11` also contains `.ssh`, and several contain `.env`. This matches an infostealer that targets browser data, crypto wallets, the macOS keychain, SSH keys and `.env` files. **This is a keyword match only. It does not prove behavior.**
+- **Plaintext strings** in the main payloads (capitalization varies): `chrome`, `exodus`, `keychain`, `wallet`, `child_process`. This matches an infostealer that targets browser data, crypto wallets and the macOS keychain. **This is a keyword match only. It does not prove behavior.** The strings `.ssh` and `.env` do not appear in plaintext in any payload.
 - **The keylogger evolved.** `key_hook_origin.js` is the simple version. `key_hook_v2.js` adds `sqlite3`, `request` and an npm package `logs-bin` that starts a `KeyManager`. What `logs-bin` does was not analyzed.
 
 ## 5. MITRE ATT&CK mapping
