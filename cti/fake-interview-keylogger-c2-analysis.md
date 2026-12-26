@@ -9,7 +9,7 @@
 
 ## 1. Summary
 
-The repository holds the command-and-control (C2) server and payloads of a campaign that matches the "Contagious Interview" pattern: a fake job interview gives the victim a Node.js project, and running it installs an infostealer and a keylogger.
+The repository holds the command-and-control (C2) server and payloads of a campaign that matches the "Contagious Interview" pattern: a fake job interview gives the victim a Node.js project, and running it installs a keylogger and what appears to be an infostealer (see section 4).
 
 Key findings:
 
@@ -203,6 +203,6 @@ Infrastructure host names and payload hashes are not listed here. They are in th
 
 ## References
 
-- Tom's Hardware report on the exposed keylogger database (credits Apiiro)
-- Joint advisory on "WaterPlum" / Contagious Interview (Japanese, US, Australian and German agencies)
+- Tom's Hardware, 10 December 2026: [North Korean fake job interview hackers leave keylogger database open](https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked) (credits Apiiro)
+- Joint advisory on "WaterPlum" / Contagious Interview, 18 September 2026 (Japanese, US, Australian and German agencies): [PDF, ic3.gov](https://www.ic3.gov/CSA/2026/260918.pdf)
 - MITRE ATT&CK: attack.mitre.org
